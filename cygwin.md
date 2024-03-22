@@ -1,4 +1,4 @@
-# dot.sh
+### dot.sh
 
 ```
 DOT_FILE=$1
@@ -11,7 +11,7 @@ cmd /c start chrome file://$CDIR/$BASE.svg
 
 ```
 
-# mp4nal.sh
+###  mp4nal.sh
 ```
 FILE=$1
 
@@ -21,7 +21,7 @@ ffmpeg -i $FILE -an -vcodec copy $BASE.h264
 
 ```
 
-# SCP GET
+###  SCP GET
 ```
 REMOTE=${1}
 LOCAL=${2}
